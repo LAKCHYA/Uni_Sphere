@@ -1,0 +1,86 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.header {
+  font-size: 2rem;
+  color: var(--color-deep-blue);
+}
+
+.notificationsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.notificationCard {
+  background: var(--color-white);
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.notificationCard:hover {
+  background-color: var(--color-off-white);
+}
+
+.unread {
+  background-color: rgba(67, 188, 205, 0.05);
+  border-left: 4px solid var(--color-aqua);
+}
+
+.iconContainer {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconLike {
+  background-color: rgba(249, 112, 104, 0.1);
+  color: var(--color-sunset-orange);
+}
+
+.iconComment {
+  background-color: rgba(67, 188, 205, 0.1);
+  color: var(--color-aqua);
+}
+
+.iconEvent {
+  background-color: rgba(11, 19, 43, 0.1);
+  color: var(--color-deep-blue);
+}
+
+.content {
+  flex: 1;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--color-text-main);
+}
+
+.text strong {
+  font-weight: 600;
+  color: var(--color-deep-blue);
+}
+
+.time {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-top: 0.25rem;
+}
